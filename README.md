@@ -70,6 +70,13 @@ This project helped in learning:
 - Mobile-First Design Principles
 - Website Layout Optimization
 
+## 🌐 Live Demo
+
+Visit the live website:
+
+  https://nidhi123-ni.github.io/decodelabs_task2/
+
+
 ## 🌟 Future Improvements
 
 - Dark Mode
